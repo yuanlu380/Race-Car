@@ -1,0 +1,52 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.app-title {
+  font-size: 2.5rem;
+  margin: 0;
+  background: linear-gradient(135deg, #FFD700, #FF6F00);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.app-subtitle {
+  margin: 8px 0 0;
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.app-main {
+  width: 100%;
+  max-width: 960px;
+}
+
+.app-controls {
+  display: flex;
+  justify-content: center;
+  margin-top: 28px;
+}
+
+@media (max-width: 767px) {
+  .app {
+    padding: 12px;
+  }
+
+  .app-title {
+    font-size: 1.6rem;
+  }
+
+  .app-header {
+    margin-bottom: 20px;
+  }
+}

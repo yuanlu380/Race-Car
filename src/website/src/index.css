@@ -1,0 +1,24 @@
+:root {
+  --color-blue-car: #2196F3;
+  --color-green-car: #4CAF50;
+  --color-red-car: #F44336;
+  --color-track: #333;
+  --color-lane-line: #fff;
+  --color-bg: #1a1a2e;
+  --color-text: #ffffff;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  -webkit-font-smoothing: antialiased;
+}

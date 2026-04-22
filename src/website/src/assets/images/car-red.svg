@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 50">
+  <!-- Body -->
+  <rect x="10" y="15" width="95" height="25" rx="8" fill="#F44336"/>
+  <!-- Roof -->
+  <path d="M45 15 L55 2 L85 2 L90 15" fill="#C62828"/>
+  <!-- Windshield -->
+  <path d="M50 15 L57 5 L82 5 L87 15" fill="#FFCDD2" opacity="0.8"/>
+  <!-- Wheels -->
+  <circle cx="30" cy="42" r="8" fill="#333"/>
+  <circle cx="30" cy="42" r="4" fill="#777"/>
+  <circle cx="85" cy="42" r="8" fill="#333"/>
+  <circle cx="85" cy="42" r="4" fill="#777"/>
+  <!-- Number -->
+  <text x="65" y="33" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="white" text-anchor="middle">3</text>
+  <!-- Stripe -->
+  <rect x="10" y="24" width="95" height="3" fill="#EF9A9A" opacity="0.6" rx="1"/>
+</svg>

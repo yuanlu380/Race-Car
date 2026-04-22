@@ -1,0 +1,29 @@
+.race-car {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 80px;
+  transition: left 0.05s linear;
+}
+
+.race-car__img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.race-car--winner {
+  animation: bounce 0.5s ease infinite alternate;
+  filter: drop-shadow(0 0 10px gold);
+}
+
+@keyframes bounce {
+  from { transform: translateY(-50%) scale(1); }
+  to   { transform: translateY(-50%) scale(1.1); }
+}
+
+@media (max-width: 767px) {
+  .race-car {
+    width: 55px;
+  }
+}

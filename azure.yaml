@@ -1,0 +1,12 @@
+name: racecar-website
+metadata:
+  template: racecar-website
+services:
+  web:
+    project: src/website
+    language: js
+    host: appservice
+    dist: dist
+infra:
+  provider: bicep
+  path: infra/bicep

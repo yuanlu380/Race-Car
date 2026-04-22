@@ -1,0 +1,76 @@
+.race-track {
+  position: relative;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  background: linear-gradient(180deg, #2a2a2a 0%, #3a3a3a 100%);
+  border: 3px solid #555;
+  border-radius: 12px;
+  overflow: hidden;
+  padding: 0;
+}
+
+.race-track__lane {
+  position: relative;
+  height: 90px;
+  border-bottom: 2px dashed rgba(255, 255, 255, 0.25);
+  padding-left: 8px;
+  display: flex;
+  align-items: center;
+}
+
+.race-track__lane:last-child {
+  border-bottom: none;
+}
+
+.race-track__lane-label {
+  position: absolute;
+  left: 8px;
+  top: 4px;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: rgba(255, 255, 255, 0.4);
+  z-index: 1;
+}
+
+.race-track__start-line {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background: #fff;
+  z-index: 2;
+}
+
+.race-track__finish-line {
+  position: absolute;
+  right: 80px;
+  top: 0;
+  bottom: 0;
+  width: 20px;
+  z-index: 2;
+  background: repeating-conic-gradient(#000 0% 25%, #fff 0% 50%) 0 0 / 10px 10px;
+  opacity: 0.7;
+}
+
+.race-track--finished .race-track__finish-line {
+  animation: flash 0.4s ease infinite alternate;
+}
+
+@keyframes flash {
+  from { opacity: 0.7; }
+  to   { opacity: 1; }
+}
+
+@media (max-width: 767px) {
+  .race-track__lane {
+    height: 65px;
+  }
+
+  .race-track__finish-line {
+    right: 55px;
+    width: 14px;
+  }
+}
